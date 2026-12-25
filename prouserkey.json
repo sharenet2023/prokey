@@ -1,0 +1,129 @@
+[
+  {
+    "device_id": "20f5eb7f9de000f4",
+    "key": "pro",
+    "expirydate": "31-12-2028",
+        "Allowoffline": true,
+    "Notes": "mine"
+  },
+  {
+    "device_id": "71f293ae0bdddff9",
+    "key": "nobita",
+    "expirydate": "31-12-2027",
+        "Allowoffline": true,
+    "Notes": "PAID"
+  },
+  {
+    "device_id": "f7f8e129c75d847f",
+    "key": "vergara",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "PAID 100"
+  },
+  {
+    "device_id": "e3556fe787644693",
+    "key": "jhunne",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "PAID"
+  },
+  {
+    "device_id": "0b720431e7b5b656",
+    "key": "canlas",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "PAID 50"
+  },
+  {
+    "device_id": "314abb3649ce3b96",
+    "key": "emzkie",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "PAID 50"
+  },
+  {
+    "device_id": "e6c32a5955c3203b",
+    "key": "yukata",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "PAID 100"
+  },
+  {
+    "device_id": "f50233fc5b776cd0",
+    "key": "bacongco",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "PAID 100"
+  },
+  {
+    "device_id": "6892241954bc15b3",
+    "key": "cabuang",
+    "expirydate": "31-12-2028",
+    "Allowoffline": true,
+    "Notes": "PAID 100"
+  },
+  {
+    "device_id": "758ab7ba468194cc",
+    "key": "karugtongtablet",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "PAID 100"
+  },
+  {
+    "device_id": "6e8e6b0a4420b6c0",
+    "key": "palacay",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "PAID 100"
+  },
+  {
+    "device_id": "ed0288104aca4259",
+    "key": "pricedump",
+    "expirydate": "31-12-2028",
+        "Allowoffline": true,
+    "Notes": "PAID 100"
+  },
+  {
+    "device_id": "22cf3dc7e3b66328",
+    "key": "regidor",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "PAID 100"
+  },
+  {
+    "device_id": "540c65a3cd823555",
+    "key": "reserve",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+  {
+    "device_id": "540c65a3cd823444",
+    "key": "reserve",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+  {
+    "device_id": "540c65a3cd82333",
+    "key": "reserve",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+  {
+    "device_id": "540c65a3cd8222",
+    "key": "reserve",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+  {
+    "device_id": "540c65a3cd823111",
+    "key": "reserve",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
+  }
+  
+]
